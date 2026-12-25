@@ -1,0 +1,15 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'py.com.laloteadora.albor'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'py.com.laloteadora.albor'
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+    }
+    // La app y la versión web usan los mismos archivos
+    sourceSets { main { assets.srcDirs = ['../docs'] } }
+}
